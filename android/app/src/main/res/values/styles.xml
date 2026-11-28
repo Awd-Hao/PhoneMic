@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      必须使用 Theme.AppCompat.* 作为父主题。
+      两个 Activity 都继承自 AppCompatActivity，而 AppCompatActivity 在 onCreate 里会检查
+      主题是否为 Theme.AppCompat 的后代，否则直接抛：
+        IllegalStateException: You need to use a Theme.AppCompat theme (or descendant) with this activity.
+      —— 表现为"一打开就闪退"。
+
+      另外注意：AppCompat 主题的属性名不带 android: 前缀。
+      带前缀的 android:colorPrimary 只有 API 21+ 的原生主题才认，写成那样在 AppCompat 下不生效。
+    -->
+    <style name="Theme.PhoneMic" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryDark">@color/brand_primary_dark</item>
+        <item name="colorAccent">@color/brand_accent</item>
+    </style>
+</resources>
