@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/icon.png" width="110" alt="PhoneMic icon">
-
 <h1>PhoneMic</h1>
 
 <p><b>把安卓手机变成 Windows 的无线麦克风</b></p>
