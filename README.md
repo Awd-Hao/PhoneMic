@@ -288,11 +288,9 @@ PhoneMic 的输出设备是否指向虚拟声卡输入口、防火墙是否放�
 
 ## 许可
 
-本项目以 [MIT License](LICENSE) 开源，欢迎 issue / PR。
+本项目以 [MIT License](LICENSE) 开源。
 VB-Cable 是 VB-Audio 的第三方免费软件，不包含在本仓库中，使用需遵守其自身许可。
 
 ---
 
 <div align="center">
-
-</div>
